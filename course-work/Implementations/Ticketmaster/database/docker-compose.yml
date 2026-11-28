@@ -1,0 +1,19 @@
+# Local development SQL Server. The password below is only for this local container.
+name: ticketmaster
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    container_name: ticketmaster-mssql
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Ticketmaster#Dev2026"
+      MSSQL_PID: Developer
+    ports:
+      - "127.0.0.1:1433:1433"
+    volumes:
+      - ticketmaster-mssql-data:/var/opt/mssql
+
+volumes:
+  ticketmaster-mssql-data:

@@ -1,0 +1,14 @@
+﻿venue_key,venue_id,name,city,country,capacity
+1,1,Sofia Grand Arena,Sofia,Bulgaria,12000
+2,2,Sofia National Stadium,Sofia,Bulgaria,40000
+3,3,Hall of Culture Sofia,Sofia,Bulgaria,3400
+4,4,Sofia Downtown Club,Sofia,Bulgaria,900
+5,5,Plovdiv Ancient Stage,Plovdiv,Bulgaria,3500
+6,6,Plovdiv Fair Hall,Plovdiv,Bulgaria,6000
+7,7,Varna Palace Arena,Varna,Bulgaria,6500
+8,8,Burgas Summer Stage,Burgas,Bulgaria,5000
+9,9,Bucharest Dome,Bucharest,Romania,15000
+10,10,Bucharest Riverside Hall,Bucharest,Romania,2800
+11,11,Thessaloniki Port Arena,Thessaloniki,Greece,8000
+12,12,Belgrade Fortress Stage,Belgrade,Serbia,10000
+13,13,Istanbul Bosphorus Hall,Istanbul,Turkey,9000

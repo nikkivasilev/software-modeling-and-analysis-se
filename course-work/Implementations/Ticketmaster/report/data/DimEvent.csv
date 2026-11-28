@@ -1,0 +1,91 @@
+﻿event_key,event_id,name,start_datetime,status
+1,1,MC Vector European Tour 2026,2026-10-28 20:00:00,Completed
+2,2,Iron Meridian European Tour 2025,2025-11-23 21:30:00,Completed
+3,3,Solar Drift European Tour 2026,2026-04-15 21:00:00,Completed
+4,4,Luna Vale Arena Tour 2025,2025-12-14 18:00:00,Completed
+5,5,Belgrade Titans vs Bucharest Falcons,2027-03-08 19:30:00,OnSale
+6,6,Belgrade Titans vs Plovdiv Rams,2026-09-19 20:30:00,Completed
+7,7,Bucharest Falcons vs Sofia Wolves,2025-08-22 18:00:00,Completed
+8,8,Young Sable Anniversary Show 2025,2025-05-11 19:30:00,Completed
+9,9,Varna Mariners vs Bucharest Falcons,2026-06-03 21:30:00,Completed
+10,10,Sofia Wolves vs Bucharest Falcons,2026-11-03 21:30:00,OnSale
+11,11,Pulse Theory Unplugged 2026,2026-10-11 20:30:00,Cancelled
+12,12,Concrete Poets Live 2026,2026-09-04 19:30:00,Completed
+13,13,Mira Solane World Tour 2026,2026-11-12 20:00:00,OnSale
+14,14,MC Vector Unplugged 2025,2025-12-04 18:00:00,Cancelled
+15,15,MC Vector Arena Tour 2025,2025-09-28 21:00:00,Completed
+16,16,Iron Meridian Unplugged 2026,2026-11-25 19:00:00,OnSale
+17,17,Solar Drift European Tour 2025,2025-09-24 19:30:00,Completed
+18,18,Plovdiv Rams vs Belgrade Titans,2025-05-12 21:30:00,Completed
+19,19,Plovdiv Rams vs Belgrade Titans,2026-05-10 18:30:00,Completed
+20,20,Sofia Wolves vs Plovdiv Rams,2025-03-08 21:30:00,Completed
+21,21,A Quiet Storm by Plovdiv Stage Company,2027-03-11 19:30:00,OnSale
+22,22,Varna Mariners vs Plovdiv Rams,2027-02-01 18:00:00,OnSale
+23,23,Blackthorn Rite Anniversary Show 2027,2027-01-10 21:30:00,OnSale
+24,24,Solar Drift Unplugged 2025,2025-08-17 19:00:00,Completed
+25,25,Young Sable World Tour 2026,2026-10-03 21:00:00,Cancelled
+26,26,Neon Harbor Anniversary Show 2026,2026-07-12 20:00:00,Completed
+27,27,Concrete Poets World Tour 2025,2025-08-23 18:30:00,Completed
+28,28,Sofia Blue Quartet World Tour 2025,2025-08-19 18:00:00,Completed
+29,29,Mira Solane Arena Tour 2025,2025-10-28 18:30:00,Completed
+30,30,Deya Sound World Tour 2026,2026-05-22 18:00:00,Completed
+31,31,Neon Harbor Unplugged 2026,2026-08-03 21:00:00,Completed
+32,32,Northwind Parade World Tour 2026,2026-05-25 19:00:00,Completed
+33,33,Thracian Strings World Tour 2026,2026-07-11 18:30:00,Completed
+34,34,Letters from Varna by Sofia Drama Ensemble,2027-02-05 20:00:00,OnSale
+35,35,Young Sable European Tour 2026,2026-07-24 18:00:00,Completed
+36,36,Ashen Crown Summer Tour 2027,2027-02-09 20:30:00,OnSale
+37,37,Northwind Parade Arena Tour 2025,2025-04-25 18:00:00,Completed
+38,38,Rhodope Voices Live 2027,2027-02-10 21:30:00,OnSale
+39,39,Varna Mariners vs Bucharest Falcons,2025-07-05 18:00:00,Completed
+40,40,The Last Summer by Sofia Drama Ensemble,2025-08-01 21:30:00,Completed
+41,41,Kalina Rae Summer Tour 2025,2025-06-27 19:00:00,Completed
+42,42,A Quiet Storm by Sofia Drama Ensemble,2025-04-07 21:00:00,Completed
+43,43,The Inheritance by Sofia Drama Ensemble,2025-03-14 21:30:00,Completed
+44,44,The Static Hearts Anniversary Show 2025,2025-07-09 21:00:00,Completed
+45,45,Deya Sound Live 2026,2026-01-13 19:30:00,Completed
+46,46,Mira Solane World Tour 2025,2025-10-16 20:30:00,Cancelled
+47,47,Dani Stoev Live 2026,2026-09-16 20:00:00,Completed
+48,48,Dani Stoev Live 2027,2027-01-26 21:30:00,OnSale
+49,49,Pop Festival September 2026,2026-09-19 18:30:00,Completed
+50,50,Deya Sound Live 2025,2025-07-17 21:00:00,Completed
+51,51,The Midnight Standards World Tour 2026,2026-10-01 19:00:00,Completed
+52,52,Letters from Varna by Plovdiv Stage Company,2025-09-24 21:30:00,Completed
+53,53,Iron Meridian Anniversary Show 2026,2026-05-10 20:00:00,Completed
+54,54,Bucharest Falcons vs Plovdiv Rams,2025-09-20 19:00:00,Completed
+55,55,The Static Hearts Live 2027,2027-03-03 20:30:00,OnSale
+56,56,Thracian Strings Arena Tour 2026,2026-08-15 21:00:00,Completed
+57,57,Bucharest Falcons vs Sofia Wolves,2026-01-21 19:00:00,Cancelled
+58,58,Sofia Blue Quartet Summer Tour 2027,2027-02-06 21:00:00,OnSale
+59,59,The Static Hearts Live 2027,2027-01-14 19:00:00,OnSale
+60,60,Solar Drift Live 2026,2026-07-04 18:30:00,Completed
+61,61,Rock Festival August 2025,2025-08-20 21:00:00,Completed
+62,62,Plovdiv Rams vs Varna Mariners,2026-01-09 18:30:00,Completed
+63,63,Pulse Theory European Tour 2025,2025-03-09 19:30:00,Completed
+64,64,Thracian Strings Unplugged 2026,2026-09-25 19:00:00,Completed
+65,65,The Inheritance by Sofia Drama Ensemble,2025-04-23 18:00:00,Completed
+66,66,Mira Solane European Tour 2026,2026-09-14 18:30:00,Completed
+67,67,Thracian Strings European Tour 2026,2026-12-13 21:30:00,OnSale
+68,68,Pulse Theory European Tour 2025,2025-05-19 18:00:00,Completed
+69,69,Pop Festival August 2025,2025-08-19 21:00:00,Cancelled
+70,70,Varna Mariners vs Belgrade Titans,2026-12-01 20:30:00,OnSale
+71,71,Kalina Rae Unplugged 2027,2027-02-10 21:30:00,OnSale
+72,72,Sofia Wolves vs Plovdiv Rams,2025-07-24 21:30:00,Completed
+73,73,Plovdiv Rams vs Belgrade Titans,2025-11-17 18:00:00,Cancelled
+74,74,Hip-Hop Festival December 2026,2026-12-09 20:30:00,OnSale
+75,75,Plovdiv Rams vs Varna Mariners,2025-06-19 20:30:00,Completed
+76,76,Blackthorn Rite Summer Tour 2025,2025-10-19 19:00:00,Completed
+77,77,Rock Festival February 2027,2027-02-16 19:00:00,OnSale
+78,78,Velvet Avalanche Unplugged 2025,2025-08-22 21:00:00,Completed
+79,79,Neon Harbor Live 2025,2025-05-09 20:30:00,Completed
+80,80,Plovdiv Rams vs Sofia Wolves,2026-09-20 21:30:00,Completed
+81,81,Mira Solane Anniversary Show 2025,2025-08-13 18:00:00,Completed
+82,82,Sofia Wolves vs Bucharest Falcons,2026-10-18 19:30:00,Completed
+83,83,A Quiet Storm by Sofia Drama Ensemble,2026-04-22 20:00:00,Completed
+84,84,Thracian Strings World Tour 2026,2026-12-19 20:30:00,OnSale
+85,85,Sofia Wolves vs Plovdiv Rams,2026-02-13 20:30:00,Completed
+86,86,Plovdiv Rams vs Sofia Wolves,2027-03-15 19:30:00,OnSale
+87,87,Pop Festival June 2025,2025-06-01 21:30:00,Completed
+88,88,Nick Harrow European Tour 2026,2026-01-18 19:30:00,Completed
+89,89,Northwind Parade Unplugged 2026,2026-06-23 20:30:00,Completed
+90,90,Rhodope Voices Summer Tour 2025,2025-08-24 20:30:00,Completed
